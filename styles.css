@@ -240,6 +240,7 @@ main {
   text-transform: uppercase;
   letter-spacing: 0.5px;
   backdrop-filter: blur(4px);
+  z-index: 2;
 }
 
 .card-body {
