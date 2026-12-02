@@ -17,7 +17,7 @@
     "indice": "69V",
     "preco": 279.93,
     "estoque": 616,
-    "imagem": "imagens/blackarrow/p10.jpg"
+    "imagem": "imagens/blackarrow/p10.jpeg"
   },
   {
     "id": 3,
@@ -27,7 +27,7 @@
     "indice": "73V",
     "preco": 324.55,
     "estoque": 16,
-    "imagem": "imagens/routeway/ecoblue-ry26.jpg"
+    "imagem": "imagens/routeway/ecoblue-ry26.png"
   },
   {
     "id": 4,
@@ -47,7 +47,7 @@
     "indice": "73V",
     "preco": 303.0,
     "estoque": 409,
-    "imagem": "imagens/blackarrow/p10.jpg"
+    "imagem": "imagens/blackarrow/p10.jpeg"
   },
   {
     "id": 6,
@@ -57,7 +57,7 @@
     "indice": "85V",
     "preco": 315.37,
     "estoque": 633,
-    "imagem": "imagens/linglong/green-max.jpg"
+    "imagem": "imagens/linglong/green-max.webp"
   },
   {
     "id": 7,
@@ -147,7 +147,7 @@
     "indice": "90/88T",
     "preco": 249.92,
     "estoque": 20,
-    "imagem": "imagens/routeway/c-roatrek-ry28.jpg"
+    "imagem": "imagens/routeway/c-roatrek-ry28.webp"
   },
   {
     "id": 16,
@@ -207,7 +207,7 @@
     "indice": "95/93S",
     "preco": 260.35,
     "estoque": 3977,
-    "imagem": "imagens/alfamotors/dk558.jpg"
+    "imagem": "imagens/alfamotors/dk558.webp"
   },
   {
     "id": 22,
@@ -217,7 +217,7 @@
     "indice": "84T",
     "preco": 295.98,
     "estoque": 873,
-    "imagem": "imagens/xbri/forza-at-f2.jpg"
+    "imagem": "imagens/xbri/forza-at-f2.webp"
   },
   {
     "id": 23,
@@ -247,7 +247,7 @@
     "indice": "86T",
     "preco": 236.71,
     "estoque": 63,
-    "imagem": "imagens/sunset/enzo-b1.jpg"
+    "imagem": "imagens/sunset/enzo-b1.webp"
   },
   {
     "id": 26,
@@ -267,7 +267,7 @@
     "indice": "86T",
     "preco": 278.01,
     "estoque": 930,
-    "imagem": "imagens/xbri/forza-at-f2.jpg"
+    "imagem": "imagens/xbri/forza-at-f2.webp"
   },
   {
     "id": 28,
@@ -287,7 +287,7 @@
     "indice": "87T",
     "preco": 270.66,
     "estoque": 41,
-    "imagem": "imagens/landspider/eurotraxx-hp.jpg"
+    "imagem": "imagens/landspider/eurotraxx-hp.webp"
   },
   {
     "id": 30,
@@ -307,7 +307,7 @@
     "indice": "88T",
     "preco": 328.6,
     "estoque": 320,
-    "imagem": "imagens/xbri/forza-at-f2.jpg"
+    "imagem": "imagens/xbri/forza-at-f2.webp"
   },
   {
     "id": 32,
@@ -317,7 +317,7 @@
     "indice": "92T",
     "preco": 434.7,
     "estoque": 50,
-    "imagem": "imagens/roadcruza/ra1100-at-lb.jpg"
+    "imagem": "imagens/roadcruza/ra1100-at-lb.webp"
   },
   {
     "id": 33,
@@ -347,7 +347,7 @@
     "indice": "81H",
     "preco": 357.28,
     "estoque": 279,
-    "imagem": "imagens/linglong/green-max.jpg"
+    "imagem": "imagens/linglong/green-max.webp"
   },
   {
     "id": 36,
@@ -357,7 +357,7 @@
     "indice": "83V",
     "preco": 392.84,
     "estoque": 15,
-    "imagem": "imagens/aptany/ra301.jpg"
+    "imagem": "imagens/aptany/ra301.webp"
   },
   {
     "id": 37,
@@ -377,7 +377,7 @@
     "indice": "75V",
     "preco": 296.23,
     "estoque": 797,
-    "imagem": "imagens/linglong/green-max.jpg"
+    "imagem": "imagens/linglong/green-max.webp"
   },
   {
     "id": 39,
@@ -397,7 +397,7 @@
     "indice": "83V",
     "preco": 295.84,
     "estoque": 385,
-    "imagem": "imagens/linglong/crosswind-hp010.jpg"
+    "imagem": "imagens/linglong/crosswind-hp010.webp"
   },
   {
     "id": 41,
@@ -407,7 +407,7 @@
     "indice": "87V",
     "preco": 297.77,
     "estoque": 19,
-    "imagem": "imagens/aderenza/speedline-d2.jpg"
+    "imagem": "imagens/aderenza/speedline-d2.webp"
   },
   {
     "id": 42,
@@ -437,7 +437,7 @@
     "indice": "84T",
     "preco": 343.76,
     "estoque": 166,
-    "imagem": "imagens/kumho/ecowing-es31.jpg"
+    "imagem": "imagens/kumho/ecowing-es31.webp"
   },
   {
     "id": 45,
@@ -517,7 +517,7 @@
     "indice": "88T",
     "preco": 376.21,
     "estoque": 51,
-    "imagem": "imagens/kumho/es31.jpg"
+    "imagem": "imagens/kumho/es31.webp"
   },
   {
     "id": 53,
@@ -537,7 +537,7 @@
     "indice": "88W",
     "preco": 376.12,
     "estoque": 526,
-    "imagem": "imagens/linglong/green-max.jpg"
+    "imagem": "imagens/linglong/green-max.webp"
   },
   {
     "id": 55,
@@ -557,7 +557,7 @@
     "indice": "81V",
     "preco": 286.1,
     "estoque": 831,
-    "imagem": "imagens/linglong/green-max.jpg"
+    "imagem": "imagens/linglong/green-max.webp"
   },
   {
     "id": 57,
@@ -567,7 +567,7 @@
     "indice": "81V",
     "preco": 292.51,
     "estoque": 633,
-    "imagem": "imagens/roadcruza/ra760.jpg"
+    "imagem": "imagens/roadcruza/ra760.jfif"
   },
   {
     "id": 58,
@@ -577,7 +577,7 @@
     "indice": "81W",
     "preco": 290.55,
     "estoque": 214,
-    "imagem": "imagens/xbri/sport.jpg"
+    "imagem": "imagens/xbri/sport.jfif"
   },
   {
     "id": 59,
@@ -587,7 +587,7 @@
     "indice": "78V",
     "preco": 291.97,
     "estoque": 236,
-    "imagem": "imagens/landspider/sportraxx-uhp.jpg"
+    "imagem": "imagens/landspider/sportraxx-uhp.webp"
   },
   {
     "id": 60,
@@ -597,7 +597,7 @@
     "indice": "84V",
     "preco": 288.39,
     "estoque": 319,
-    "imagem": "imagens/massimo/ottima-plus.jpg"
+    "imagem": "imagens/massimo/ottima-plus.webp"
   },
   {
     "id": 61,
@@ -627,7 +627,7 @@
     "indice": "86V",
     "preco": 259.57,
     "estoque": 62,
-    "imagem": "imagens/bison/rp68.jpg"
+    "imagem": "imagens/bison/rp68.webp"
   },
   {
     "id": 64,
@@ -637,7 +637,7 @@
     "indice": "84V",
     "preco": 322.88,
     "estoque": 25,
-    "imagem": "imagens/alfamotors/dk728.jpg"
+    "imagem": "imagens/alfamotors/dk728.webp"
   },
   {
     "id": 65,
@@ -647,7 +647,7 @@
     "indice": "84V",
     "preco": 325.88,
     "estoque": 149,
-    "imagem": "imagens/nebula/pioneer.jpg"
+    "imagem": "imagens/nebula/pioneer.webp"
   },
   {
     "id": 66,
@@ -657,7 +657,7 @@
     "indice": "88V",
     "preco": 333.22,
     "estoque": 17,
-    "imagem": "imagens/linglong/green-max-hp010.jpg"
+    "imagem": "imagens/linglong/green-max-hp010.webp"
   },
   {
     "id": 67,
@@ -667,7 +667,7 @@
     "indice": "85H",
     "preco": 306.28,
     "estoque": 103,
-    "imagem": "imagens/routeway/ecoblue-ry26.jpg"
+    "imagem": "imagens/routeway/ecoblue-ry26.png"
   },
   {
     "id": 68,
@@ -677,7 +677,7 @@
     "indice": "85V",
     "preco": 296.83,
     "estoque": 868,
-    "imagem": "imagens/durable/confort-f01.jpg"
+    "imagem": "imagens/durable/confort-f01.webp"
   },
   {
     "id": 69,
@@ -687,7 +687,7 @@
     "indice": "85V",
     "preco": 251.94,
     "estoque": 439,
-    "imagem": "imagens/linglong/crosswind-hp010.jpg"
+    "imagem": "imagens/linglong/crosswind-hp010.webp"
   },
   {
     "id": 70,
@@ -707,7 +707,7 @@
     "indice": "85V",
     "preco": 296.88,
     "estoque": 33,
-    "imagem": "imagens/delmax/ultimapro-up1.jpg"
+    "imagem": "imagens/delmax/ultimapro-up1.webp"
   },
   {
     "id": 72,
@@ -737,7 +737,7 @@
     "indice": "86H",
     "preco": 321.57,
     "estoque": 76,
-    "imagem": "imagens/kpatos/fm601.jpg"
+    "imagem": "imagens/kpatos/fm601.webp"
   },
   {
     "id": 75,
@@ -767,7 +767,7 @@
     "indice": "88H",
     "preco": 386.29,
     "estoque": 87,
-    "imagem": "imagens/kumho/ecowing-es31.jpg"
+    "imagem": "imagens/kumho/ecowing-es31.webp"
   },
   {
     "id": 78,
@@ -807,7 +807,7 @@
     "indice": "91H",
     "preco": 267.3,
     "estoque": 28,
-    "imagem": "imagens/xbri/fastway-c2.jpg"
+    "imagem": "imagens/xbri/fastway-c2.webp"
   },
   {
     "id": 82,
@@ -817,7 +817,7 @@
     "indice": "91V",
     "preco": 289.7,
     "estoque": 565,
-    "imagem": "imagens/kpatos/fm601.jpg"
+    "imagem": "imagens/kpatos/fm601.webp"
   },
   {
     "id": 83,
@@ -827,7 +827,7 @@
     "indice": "91V",
     "preco": 256.98,
     "estoque": 583,
-    "imagem": "imagens/blackarrow/p15.jpg"
+    "imagem": "imagens/blackarrow/p15.jfif"
   },
   {
     "id": 84,
@@ -837,7 +837,7 @@
     "indice": "91V",
     "preco": 252.13,
     "estoque": 464,
-    "imagem": "imagens/nereus/sailfish-ns601.jpg"
+    "imagem": "imagens/generic.jpg"
   },
   {
     "id": 85,
@@ -847,7 +847,7 @@
     "indice": "106/104R",
     "preco": 360.47,
     "estoque": 96,
-    "imagem": "imagens/aptany/rl108-tracforce.jpg"
+    "imagem": "imagens/aptany/rl108-tracforce.webp"
   },
   {
     "id": 86,
@@ -857,7 +857,7 @@
     "indice": "81H",
     "preco": 353.87,
     "estoque": 119,
-    "imagem": "imagens/linglong/green-max.jpg"
+    "imagem": "imagens/linglong/green-max.webp"
   },
   {
     "id": 87,
@@ -877,7 +877,7 @@
     "indice": "84W",
     "preco": 297.63,
     "estoque": 119,
-    "imagem": "imagens/massimo/zr-ottima-plus.jpg"
+    "imagem": "imagens/massimo/zr-ottima-plus.webp"
   },
   {
     "id": 89,
@@ -887,7 +887,7 @@
     "indice": "88V",
     "preco": 301.08,
     "estoque": 162,
-    "imagem": "imagens/bison/rp68.jpg"
+    "imagem": "imagens/bison/rp68.webp"
   },
   {
     "id": 90,
@@ -917,7 +917,7 @@
     "indice": "91V",
     "preco": 280.39,
     "estoque": 25,
-    "imagem": "imagens/linglong/green-max-hp010.jpg"
+    "imagem": "imagens/linglong/green-max-hp010.webp"
   },
   {
     "id": 93,
@@ -937,7 +937,7 @@
     "indice": "94W",
     "preco": 277.83,
     "estoque": 70,
-    "imagem": "imagens/firemax/zr-fm601.jpg"
+    "imagem": "imagens/firemax/zr-fm601.jfif"
   },
   {
     "id": 95,
@@ -947,7 +947,7 @@
     "indice": "94W",
     "preco": 282.95,
     "estoque": 3712,
-    "imagem": "imagens/kpatos/zr-fm601.jpg"
+    "imagem": "imagens/kpatos/zr-fm601.webp"
   },
   {
     "id": 96,
@@ -967,7 +967,7 @@
     "indice": "91H",
     "preco": 299.86,
     "estoque": 319,
-    "imagem": "imagens/alfamotors/dk569.jpg"
+    "imagem": "imagens/alfamotors/dk569.jfif"
   },
   {
     "id": 98,
@@ -977,7 +977,7 @@
     "indice": "91H",
     "preco": 374.13,
     "estoque": 146,
-    "imagem": "imagens/xbri/forza-at-a1.jpg"
+    "imagem": "imagens/xbri/forza-at-a1.webp"
   },
   {
     "id": 99,
@@ -987,7 +987,7 @@
     "indice": "92H",
     "preco": 443.6,
     "estoque": 69,
-    "imagem": "imagens/kumho/ecowing-es31.jpg"
+    "imagem": "imagens/kumho/ecowing-es31.webp"
   },
   {
     "id": 100,
@@ -997,7 +997,7 @@
     "indice": "92H",
     "preco": 377.53,
     "estoque": 15,
-    "imagem": "imagens/xbri/forza-at-2.jpg"
+    "imagem": "imagens/xbri/forza-at-2.webp"
   },
   {
     "id": 101,
@@ -1007,7 +1007,7 @@
     "indice": "92H",
     "preco": 370.19,
     "estoque": 66,
-    "imagem": "imagens/xbri/forza-at-a1.jpg"
+    "imagem": "imagens/xbri/forza-at-a1.webp"
   },
   {
     "id": 102,
@@ -1017,7 +1017,7 @@
     "indice": "92H",
     "preco": 295.42,
     "estoque": 24,
-    "imagem": "imagens/bison/rp68.jpg"
+    "imagem": "imagens/bison/rp68.webp"
   },
   {
     "id": 103,
@@ -1037,7 +1037,7 @@
     "indice": "92R",
     "preco": 490.04,
     "estoque": 1311,
-    "imagem": "imagens/xbri/brutus-ta-lb.jpg"
+    "imagem": "imagens/xbri/brutus-ta-lb.webp"
   },
   {
     "id": 105,
@@ -1047,7 +1047,7 @@
     "indice": "92V",
     "preco": 338.72,
     "estoque": 35,
-    "imagem": "imagens/blackarrow/at02-at.jpg"
+    "imagem": "imagens/blackarrow/at02-at.webp"
   },
   {
     "id": 106,
@@ -1087,7 +1087,7 @@
     "indice": "96T",
     "preco": 382.09,
     "estoque": 530,
-    "imagem": "imagens/massimo/forte-at-lb.jpg"
+    "imagem": "imagens/massimo/forte-at-lb.webp"
   },
   {
     "id": 110,
@@ -1097,7 +1097,7 @@
     "indice": "94H",
     "preco": 393.15,
     "estoque": 16,
-    "imagem": "imagens/blackarrow/at02-at.jpg"
+    "imagem": "imagens/blackarrow/at02-at.webp"
   },
   {
     "id": 111,
@@ -1107,7 +1107,7 @@
     "indice": "94H",
     "preco": 368.07,
     "estoque": 27,
-    "imagem": "imagens/alfamotors/dk569.jpg"
+    "imagem": "imagens/alfamotors/dk569.jfif"
   },
   {
     "id": 112,
@@ -1117,7 +1117,7 @@
     "indice": "94H",
     "preco": 391.97,
     "estoque": 22,
-    "imagem": "imagens/massimo/forte-at-lb.jpg"
+    "imagem": "imagens/massimo/forte-at-lb.webp"
   },
   {
     "id": 113,
@@ -1127,7 +1127,7 @@
     "indice": "94H",
     "preco": 417.32,
     "estoque": 16,
-    "imagem": "imagens/xbri/forza-at-2.jpg"
+    "imagem": "imagens/xbri/forza-at-2.webp"
   },
   {
     "id": 114,
@@ -1137,7 +1137,7 @@
     "indice": "94H",
     "preco": 438.78,
     "estoque": 171,
-    "imagem": "imagens/xbri/forza-at-c1-lb.jpg"
+    "imagem": "imagens/xbri/forza-at-c1-lb.webp"
   },
   {
     "id": 115,
@@ -1157,7 +1157,7 @@
     "indice": "95H",
     "preco": 367.84,
     "estoque": 83,
-    "imagem": "imagens/alfamotors/dk558.jpg"
+    "imagem": "imagens/alfamotors/dk558.webp"
   },
   {
     "id": 117,
@@ -1197,7 +1197,7 @@
     "indice": "96T",
     "preco": 414.94,
     "estoque": 217,
-    "imagem": "imagens/massimo/forte-at-lb.jpg"
+    "imagem": "imagens/massimo/forte-at-lb.webp"
   },
   {
     "id": 121,
@@ -1207,7 +1207,7 @@
     "indice": "96T",
     "preco": 458.8,
     "estoque": 65,
-    "imagem": "imagens/xbri/forza-at-c1-lb.jpg"
+    "imagem": "imagens/xbri/forza-at-c1-lb.webp"
   },
   {
     "id": 122,
@@ -1217,7 +1217,7 @@
     "indice": "96T",
     "preco": 508.72,
     "estoque": 64,
-    "imagem": "imagens/roadcruza/ra1100-at-lb.jpg"
+    "imagem": "imagens/roadcruza/ra1100-at-lb.webp"
   },
   {
     "id": 123,
@@ -1237,7 +1237,7 @@
     "indice": "102/99Q",
     "preco": 537.85,
     "estoque": 26,
-    "imagem": "imagens/xbri/brutus-ta-lb.jpg"
+    "imagem": "imagens/xbri/brutus-ta-lb.webp"
   },
   {
     "id": 125,
@@ -1247,7 +1247,7 @@
     "indice": "110/108R",
     "preco": 440.54,
     "estoque": 687,
-    "imagem": "imagens/xbri/c-forza-van-f1.jpg"
+    "imagem": "imagens/xbri/c-forza-van-f1.webp"
   },
   {
     "id": 126,
@@ -1257,7 +1257,7 @@
     "indice": "109/107R",
     "preco": 489.38,
     "estoque": 42,
-    "imagem": "imagens/xbri/cargoplus-3.jpg"
+    "imagem": "imagens/xbri/cargoplus-3.jfif"
   },
   {
     "id": 127,
@@ -1277,7 +1277,7 @@
     "indice": "83W",
     "preco": 412.98,
     "estoque": 437,
-    "imagem": "imagens/roadcruza/zr-ra760.jpg"
+    "imagem": "imagens/roadcruza/zr-ra760.png"
   },
   {
     "id": 129,
@@ -1287,7 +1287,7 @@
     "indice": "84W",
     "preco": 352.18,
     "estoque": 132,
-    "imagem": "imagens/xbri/sport.jpg"
+    "imagem": "imagens/xbri/sport.jfif"
   },
   {
     "id": 130,
@@ -1307,7 +1307,7 @@
     "indice": "91W",
     "preco": 412.08,
     "estoque": 86,
-    "imagem": "imagens/alfamotors/zr-dk798.jpg"
+    "imagem": "imagens/alfamotors/zr-dk798.jfif"
   },
   {
     "id": 132,
@@ -1317,7 +1317,7 @@
     "indice": "91W",
     "preco": 422.33,
     "estoque": 51,
-    "imagem": "imagens/xbri/zr-sport-plus-f1.jpg"
+    "imagem": "imagens/xbri/zr-sport-plus-f1.webp"
   },
   {
     "id": 133,
@@ -1327,7 +1327,7 @@
     "indice": "93V",
     "preco": 359.2,
     "estoque": 306,
-    "imagem": "imagens/bison/rp68.jpg"
+    "imagem": "imagens/bison/rp68.webp"
   },
   {
     "id": 134,
@@ -1337,7 +1337,7 @@
     "indice": "93W",
     "preco": 424.32,
     "estoque": 25,
-    "imagem": "imagens/kapsen/zr-s2000.jpg"
+    "imagem": "imagens/kapsen/zr-s2000.jfif"
   },
   {
     "id": 135,
@@ -1347,7 +1347,7 @@
     "indice": "94V",
     "preco": 383.78,
     "estoque": 508,
-    "imagem": "imagens/bison/rp68.jpg"
+    "imagem": "imagens/bison/rp68.webp"
   },
   {
     "id": 136,
@@ -1357,7 +1357,7 @@
     "indice": "95V",
     "preco": 333.28,
     "estoque": 188,
-    "imagem": "imagens/blackarrow/p15.jpg"
+    "imagem": "imagens/blackarrow/p15.jfif"
   },
   {
     "id": 137,
@@ -1387,7 +1387,7 @@
     "indice": "103/100R",
     "preco": 595.21,
     "estoque": 376,
-    "imagem": "imagens/xbri/brutus-ta-lb.jpg"
+    "imagem": "imagens/xbri/brutus-ta-lb.webp"
   },
   {
     "id": 140,
@@ -1397,7 +1397,7 @@
     "indice": "109/107R",
     "preco": 451.4,
     "estoque": 51,
-    "imagem": "imagens/roadwing/c-rw-05.jpg"
+    "imagem": "imagens/roadwing/c-rw-05.webp"
   },
   {
     "id": 141,
@@ -1407,7 +1407,7 @@
     "indice": "100H",
     "preco": 498.62,
     "estoque": 74,
-    "imagem": "imagens/aptany/ru025.jpg"
+    "imagem": "imagens/aptany/ru025.jfif"
   },
   {
     "id": 142,
@@ -1417,7 +1417,7 @@
     "indice": "116/114R",
     "preco": 526.2,
     "estoque": 809,
-    "imagem": "imagens/xbri/c-cargoplus-3.jpg"
+    "imagem": "imagens/xbri/c-cargoplus-3.png"
   },
   {
     "id": 143,
@@ -1427,7 +1427,7 @@
     "indice": "107S",
     "preco": 665.99,
     "estoque": 478,
-    "imagem": "imagens/westlake/sl369-at.jpg"
+    "imagem": "imagens/westlake/sl369-at.png"
   },
   {
     "id": 144,
@@ -1437,7 +1437,7 @@
     "indice": "85W",
     "preco": 430.5,
     "estoque": 32,
-    "imagem": "imagens/aptany/zr-ra301.jpg"
+    "imagem": "imagens/aptany/zr-ra301.webp"
   },
   {
     "id": 145,
@@ -1447,7 +1447,7 @@
     "indice": "88W",
     "preco": 422.44,
     "estoque": 130,
-    "imagem": "imagens/aptany/zr-ra301-sport-macro.jpg"
+    "imagem": "imagens/aptany/zr-ra301-sport-macro.jfif"
   },
   {
     "id": 146,
@@ -1457,7 +1457,7 @@
     "indice": "90W",
     "preco": 421.1,
     "estoque": 240,
-    "imagem": "imagens/firemax/fm601.jpg"
+    "imagem": "imagens/firemax/fm601.webp"
   },
   {
     "id": 147,
@@ -1477,7 +1477,7 @@
     "indice": "92W",
     "preco": 388.77,
     "estoque": 77,
-    "imagem": "imagens/massimo/zr-ottima-plus.jpg"
+    "imagem": "imagens/massimo/zr-ottima-plus.webp"
   },
   {
     "id": 149,
@@ -1487,7 +1487,7 @@
     "indice": "92W",
     "preco": 417.02,
     "estoque": 41,
-    "imagem": "imagens/xbri/zr-sport-plus-f1.jpg"
+    "imagem": "imagens/xbri/zr-sport-plus-f1.webp"
   },
   {
     "id": 150,
@@ -1497,7 +1497,7 @@
     "indice": "93Y",
     "preco": 464.94,
     "estoque": 15,
-    "imagem": "imagens/kpatos/zr-fm601.jpg"
+    "imagem": "imagens/kpatos/zr-fm601.webp"
   },
   {
     "id": 151,
@@ -1507,7 +1507,7 @@
     "indice": "91W",
     "preco": 466.68,
     "estoque": 15,
-    "imagem": "imagens/kumho/zr-ecowing-es31.jpg"
+    "imagem": "imagens/kumho/zr-ecowing-es31.jfif"
   },
   {
     "id": 152,
@@ -1517,7 +1517,7 @@
     "indice": "91W",
     "preco": 584.06,
     "estoque": 15,
-    "imagem": "imagens/aptany/zr-ra302-runflat.jpg"
+    "imagem": "imagens/aptany/zr-ra302-runflat.jfif"
   },
   {
     "id": 153,
@@ -1527,7 +1527,7 @@
     "indice": "95V",
     "preco": 369.74,
     "estoque": 15,
-    "imagem": "imagens/bison/rp68.jpg"
+    "imagem": "imagens/bison/rp68.webp"
   },
   {
     "id": 154,
@@ -1537,7 +1537,7 @@
     "indice": "98V",
     "preco": 357.01,
     "estoque": 82,
-    "imagem": "imagens/golden-crown/rp68.jpg"
+    "imagem": "imagens/golden-crown/rp68.webp"
   },
   {
     "id": 155,
@@ -1547,7 +1547,7 @@
     "indice": "98V",
     "preco": 353.83,
     "estoque": 16,
-    "imagem": "imagens/bison/rp68.jpg"
+    "imagem": "imagens/bison/rp68.webp"
   },
   {
     "id": 156,
@@ -1557,7 +1557,7 @@
     "indice": "94W",
     "preco": 720.24,
     "estoque": 60,
-    "imagem": "imagens/aptany/zr-ra302-sport-macro-runflat.jpg"
+    "imagem": "imagens/aptany/zr-ra302-sport-macro-runflat.webp"
   },
   {
     "id": 157,
@@ -1577,7 +1577,7 @@
     "indice": "95W",
     "preco": 463.11,
     "estoque": 314,
-    "imagem": "imagens/westlake/z-108.jpg"
+    "imagem": "imagens/westlake/z-108.jfif"
   },
   {
     "id": 159,
@@ -1587,7 +1587,7 @@
     "indice": "101W",
     "preco": 469.89,
     "estoque": 18,
-    "imagem": "imagens/aptany/zr-ra301.jpg"
+    "imagem": "imagens/aptany/zr-ra301.webp"
   },
   {
     "id": 160,
@@ -1607,7 +1607,7 @@
     "indice": "98V",
     "preco": 397.34,
     "estoque": 143,
-    "imagem": "imagens/bison/rp68.jpg"
+    "imagem": "imagens/bison/rp68.webp"
   },
   {
     "id": 162,
@@ -1617,7 +1617,7 @@
     "indice": "98V",
     "preco": 489.29,
     "estoque": 19,
-    "imagem": "imagens/friezza/speed-ms01.jpg"
+    "imagem": "imagens/friezza/speed-ms01.png"
   },
   {
     "id": 163,
@@ -1637,7 +1637,7 @@
     "indice": "99H",
     "preco": 574.02,
     "estoque": 133,
-    "imagem": "imagens/xbri/forza-at-2.jpg"
+    "imagem": "imagens/xbri/forza-at-2.webp"
   },
   {
     "id": 165,
@@ -1647,7 +1647,7 @@
     "indice": "99H",
     "preco": 410.2,
     "estoque": 272,
-    "imagem": "imagens/bison/rp68.jpg"
+    "imagem": "imagens/bison/rp68.webp"
   },
   {
     "id": 166,
@@ -1657,7 +1657,7 @@
     "indice": "100H",
     "preco": 451.84,
     "estoque": 43,
-    "imagem": "imagens/kpatos/fm518.jpg"
+    "imagem": "imagens/kpatos/fm518.jfif"
   },
   {
     "id": 167,
@@ -1677,7 +1677,7 @@
     "indice": "101/98R",
     "preco": 685.98,
     "estoque": 520,
-    "imagem": "imagens/xbri/brutus-ta-lb.jpg"
+    "imagem": "imagens/xbri/brutus-ta-lb.webp"
   },
   {
     "id": 169,
@@ -1687,7 +1687,7 @@
     "indice": "112/110T",
     "preco": 483.1,
     "estoque": 546,
-    "imagem": "imagens/xbri/c-forza-van-f1.jpg"
+    "imagem": "imagens/xbri/c-forza-van-f1.webp"
   },
   {
     "id": 170,
@@ -1697,7 +1697,7 @@
     "indice": "102H",
     "preco": 481.36,
     "estoque": 541,
-    "imagem": "imagens/xbri/ecology-c1.jpg"
+    "imagem": "imagens/xbri/ecology-c1.png"
   },
   {
     "id": 171,
@@ -1707,7 +1707,7 @@
     "indice": "102H",
     "preco": 428.47,
     "estoque": 498,
-    "imagem": "imagens/bison/rp68.jpg"
+    "imagem": "imagens/bison/rp68.webp"
   },
   {
     "id": 172,
@@ -1717,7 +1717,7 @@
     "indice": "102H",
     "preco": 444.34,
     "estoque": 414,
-    "imagem": "imagens/golden-crown/rp68.jpg"
+    "imagem": "imagens/golden-crown/rp68.webp"
   },
   {
     "id": 173,
@@ -1747,7 +1747,7 @@
     "indice": "107/103S",
     "preco": 736.0,
     "estoque": 506,
-    "imagem": "imagens/xbri/brutus-ta-lb.jpg"
+    "imagem": "imagens/xbri/brutus-ta-lb.webp"
   },
   {
     "id": 176,
@@ -1757,7 +1757,7 @@
     "indice": "103T",
     "preco": 643.69,
     "estoque": 28,
-    "imagem": "imagens/xbri/forza-at-2.jpg"
+    "imagem": "imagens/xbri/forza-at-2.webp"
   },
   {
     "id": 177,
@@ -1767,7 +1767,7 @@
     "indice": "107H",
     "preco": 497.5,
     "estoque": 74,
-    "imagem": "imagens/roadking/argos-ht.jpg"
+    "imagem": "imagens/roadking/argos-ht.jfif"
   },
   {
     "id": 178,
@@ -1777,7 +1777,7 @@
     "indice": "115/112Q",
     "preco": 774.01,
     "estoque": 62,
-    "imagem": "imagens/xbri/brutus-ta-lb.jpg"
+    "imagem": "imagens/xbri/brutus-ta-lb.webp"
   },
   {
     "id": 179,
@@ -1787,7 +1787,7 @@
     "indice": "110/107Q",
     "preco": 688.97,
     "estoque": 55,
-    "imagem": "imagens/linglong/crosswind-mt.jpg"
+    "imagem": "imagens/linglong/crosswind-mt.jfif"
   },
   {
     "id": 180,
@@ -1797,7 +1797,7 @@
     "indice": "121/120R",
     "preco": 568.03,
     "estoque": 17,
-    "imagem": "imagens/sunset/c-over-cargo-b3.jpg"
+    "imagem": "imagens/sunset/c-over-cargo-b3.webp"
   },
   {
     "id": 181,
@@ -1807,7 +1807,7 @@
     "indice": "97W",
     "preco": 416.53,
     "estoque": 17,
-    "imagem": "imagens/aptany/zr-ra301-sport-macro.jpg"
+    "imagem": "imagens/aptany/zr-ra301-sport-macro.jfif"
   },
   {
     "id": 182,
@@ -1827,7 +1827,7 @@
     "indice": "98W",
     "preco": 438.37,
     "estoque": 25,
-    "imagem": "imagens/kpatos/zr-fm601.jpg"
+    "imagem": "imagens/kpatos/zr-fm601.webp"
   },
   {
     "id": 184,
@@ -1837,7 +1837,7 @@
     "indice": "95W",
     "preco": 565.34,
     "estoque": 262,
-    "imagem": "imagens/xbri/sport.jpg"
+    "imagem": "imagens/xbri/sport.jfif"
   },
   {
     "id": 185,
@@ -1847,7 +1847,7 @@
     "indice": "97W",
     "preco": 532.43,
     "estoque": 217,
-    "imagem": "imagens/aptany/zr-ra301-sport-macro.jpg"
+    "imagem": "imagens/aptany/zr-ra301-sport-macro.jfif"
   },
   {
     "id": 186,
@@ -1867,7 +1867,7 @@
     "indice": "103W",
     "preco": 574.52,
     "estoque": 334,
-    "imagem": "imagens/blackarrow/zr-p15a.jpg"
+    "imagem": "imagens/blackarrow/zr-p15a.jfif"
   },
   {
     "id": 188,
@@ -1877,7 +1877,7 @@
     "indice": "103W",
     "preco": 427.91,
     "estoque": 153,
-    "imagem": "imagens/delmax/ultima-plus.jpg"
+    "imagem": "imagens/delmax/ultima-plus.jfif"
   },
   {
     "id": 189,
@@ -1897,7 +1897,7 @@
     "indice": "104V",
     "preco": 531.22,
     "estoque": 32,
-    "imagem": "imagens/kpatos/fm601.jpg"
+    "imagem": "imagens/kpatos/fm601.webp"
   },
   {
     "id": 191,
@@ -1907,7 +1907,7 @@
     "indice": "104V",
     "preco": 553.57,
     "estoque": 109,
-    "imagem": "imagens/xbri/forza-ht-w1.jpg"
+    "imagem": "imagens/xbri/forza-ht-w1.jfif"
   },
   {
     "id": 192,
@@ -1917,7 +1917,7 @@
     "indice": "101V",
     "preco": 582.22,
     "estoque": 17,
-    "imagem": "imagens/bison/rp68.jpg"
+    "imagem": "imagens/bison/rp68.webp"
   },
   {
     "id": 193,
@@ -1937,7 +1937,7 @@
     "indice": "100V",
     "preco": 380.93,
     "estoque": 898,
-    "imagem": "imagens/alfamotors/dk569.jpg"
+    "imagem": "imagens/alfamotors/dk569.jfif"
   },
   {
     "id": 195,
@@ -1947,7 +1947,7 @@
     "indice": "102H",
     "preco": 463.73,
     "estoque": 719,
-    "imagem": "imagens/aptany/ru025.jpg"
+    "imagem": "imagens/aptany/ru025.jfif"
   },
   {
     "id": 196,
@@ -1957,7 +1957,7 @@
     "indice": "102V",
     "preco": 537.6,
     "estoque": 16,
-    "imagem": "imagens/autogreen/sport-cruiser-sc6.jpg"
+    "imagem": "imagens/autogreen/sport-cruiser-sc6.jfif"
   },
   {
     "id": 197,
@@ -1977,7 +1977,7 @@
     "indice": "103H",
     "preco": 467.62,
     "estoque": 313,
-    "imagem": "imagens/bison/rp68.jpg"
+    "imagem": "imagens/bison/rp68.webp"
   },
   {
     "id": 199,
@@ -1987,7 +1987,7 @@
     "indice": "103H",
     "preco": 563.55,
     "estoque": 115,
-    "imagem": "imagens/westlake/z-203.jpg"
+    "imagem": "imagens/westlake/z-203.jfif"
   },
   {
     "id": 200,
@@ -1997,7 +1997,7 @@
     "indice": "103T",
     "preco": 617.94,
     "estoque": 26,
-    "imagem": "imagens/westlake/sl399-at-lb.jpg"
+    "imagem": "imagens/westlake/sl399-at-lb.jfif"
   },
   {
     "id": 201,
@@ -2017,7 +2017,7 @@
     "indice": "115/113T",
     "preco": 478.22,
     "estoque": 152,
-    "imagem": "imagens/hilo/c-brawn-xc1.jpg"
+    "imagem": "imagens/hilo/c-brawn-xc1.png"
   },
   {
     "id": 203,
@@ -2027,7 +2027,7 @@
     "indice": "109T",
     "preco": 521.45,
     "estoque": 410,
-    "imagem": "imagens/sunset/all-terrain-ta.jpg"
+    "imagem": "imagens/sunset/all-terrain-ta.jfif"
   },
   {
     "id": 204,
@@ -2047,7 +2047,7 @@
     "indice": "120/116Q",
     "preco": 876.72,
     "estoque": 54,
-    "imagem": "imagens/xbri/brutus-ta-lb.jpg"
+    "imagem": "imagens/xbri/brutus-ta-lb.webp"
   },
   {
     "id": 206,
@@ -2057,7 +2057,7 @@
     "indice": "120/116R",
     "preco": 610.11,
     "estoque": 51,
-    "imagem": "imagens/alfamotors/dk788-at.jpg"
+    "imagem": "imagens/alfamotors/dk788-at.jfif"
   },
   {
     "id": 207,
@@ -2067,7 +2067,7 @@
     "indice": "95W",
     "preco": 454.96,
     "estoque": 70,
-    "imagem": "imagens/roadking/radial-f105.jpg"
+    "imagem": "imagens/roadking/radial-f105.jpeg"
   },
   {
     "id": 208,
@@ -2077,7 +2077,7 @@
     "indice": "95W",
     "preco": 461.44,
     "estoque": 56,
-    "imagem": "imagens/kpatos/fm601.jpg"
+    "imagem": "imagens/kpatos/fm601.webp"
   },
   {
     "id": 209,
@@ -2107,7 +2107,7 @@
     "indice": "100Y",
     "preco": 458.9,
     "estoque": 15,
-    "imagem": "imagens/landspider/zr-sportraxx-uhp.jpg"
+    "imagem": "imagens/landspider/zr-sportraxx-uhp.jfif"
   },
   {
     "id": 212,
@@ -2127,7 +2127,7 @@
     "indice": "99W",
     "preco": 587.71,
     "estoque": 121,
-    "imagem": "imagens/xbri/sport-c1.jpg"
+    "imagem": "imagens/xbri/sport-c1.webp"
   },
   {
     "id": 214,
@@ -2137,7 +2137,7 @@
     "indice": "105V",
     "preco": 586.46,
     "estoque": 102,
-    "imagem": "imagens/kpatos/fm518.jpg"
+    "imagem": "imagens/kpatos/fm518.jfif"
   },
   {
     "id": 215,
@@ -2147,7 +2147,7 @@
     "indice": "107H",
     "preco": 608.23,
     "estoque": 94,
-    "imagem": "imagens/xbri/forza-ht-f1.jpg"
+    "imagem": "imagens/xbri/forza-ht-f1.jfif"
   },
   {
     "id": 216,
@@ -2157,7 +2157,7 @@
     "indice": "107T",
     "preco": 652.6,
     "estoque": 147,
-    "imagem": "imagens/xbri/forza-at-f1.jpg"
+    "imagem": "imagens/xbri/forza-at-f1.jfif"
   },
   {
     "id": 217,
@@ -2167,7 +2167,7 @@
     "indice": "111H",
     "preco": 713.09,
     "estoque": 56,
-    "imagem": "imagens/sunset/road-traction-rt-lb.jpg"
+    "imagem": "imagens/sunset/road-traction-rt-lb.png"
   },
   {
     "id": 218,
@@ -2177,7 +2177,7 @@
     "indice": "113/110S",
     "preco": 755.44,
     "estoque": 44,
-    "imagem": "imagens/xbri/brutus-ta-lb.jpg"
+    "imagem": "imagens/xbri/brutus-ta-lb.webp"
   },
   {
     "id": 219,
@@ -2187,7 +2187,7 @@
     "indice": "120/116Q",
     "preco": 849.76,
     "estoque": 146,
-    "imagem": "imagens/xbri/brutus-ta-lb.jpg"
+    "imagem": "imagens/xbri/brutus-ta-lb.webp"
   },
   {
     "id": 220,
@@ -2207,7 +2207,7 @@
     "indice": "114/111Q",
     "preco": 687.5,
     "estoque": 36,
-    "imagem": "imagens/transmate/transfortis-mt01.jpg"
+    "imagem": "imagens/transmate/transfortis-mt01.jfif"
   },
   {
     "id": 222,
@@ -2217,7 +2217,7 @@
     "indice": "100W",
     "preco": 566.5,
     "estoque": 45,
-    "imagem": "imagens/xbri/sport.jpg"
+    "imagem": "imagens/xbri/sport.jfif"
   },
   {
     "id": 223,
@@ -2227,7 +2227,7 @@
     "indice": "104W",
     "preco": 598.01,
     "estoque": 54,
-    "imagem": "imagens/xbri/sport-c1.jpg"
+    "imagem": "imagens/xbri/sport-c1.webp"
   },
   {
     "id": 224,
@@ -2237,7 +2237,7 @@
     "indice": "105Y",
     "preco": 666.71,
     "estoque": 77,
-    "imagem": "imagens/tracmax/zr-x-privilo-tx3.jpg"
+    "imagem": "imagens/tracmax/zr-x-privilo-tx3.jfif"
   },
   {
     "id": 225,
@@ -2247,7 +2247,7 @@
     "indice": "109W",
     "preco": 552.25,
     "estoque": 38,
-    "imagem": "imagens/kpatos/zr-fm601.jpg"
+    "imagem": "imagens/kpatos/zr-fm601.webp"
   },
   {
     "id": 226,
@@ -2257,7 +2257,7 @@
     "indice": "111V",
     "preco": 536.19,
     "estoque": 494,
-    "imagem": "imagens/roadking/argos-ax9.jpg"
+    "imagem": "imagens/roadking/argos-ax9.png"
   },
   {
     "id": 227,
@@ -2277,7 +2277,7 @@
     "indice": "116/112R",
     "preco": 915.37,
     "estoque": 149,
-    "imagem": "imagens/xbri/brutus-ta-lb.jpg"
+    "imagem": "imagens/xbri/brutus-ta-lb.webp"
   },
   {
     "id": 229,
@@ -2287,7 +2287,7 @@
     "indice": "112T",
     "preco": 729.86,
     "estoque": 23,
-    "imagem": "imagens/xbri/forza-at-2.jpg"
+    "imagem": "imagens/xbri/forza-at-2.webp"
   },
   {
     "id": 230,
@@ -2297,7 +2297,7 @@
     "indice": "112V",
     "preco": 511.5,
     "estoque": 72,
-    "imagem": "imagens/roadking/argos-ax9.jpg"
+    "imagem": "imagens/roadking/argos-ax9.png"
   },
   {
     "id": 231,
@@ -2307,7 +2307,7 @@
     "indice": "110H",
     "preco": 629.02,
     "estoque": 26,
-    "imagem": "imagens/roadking/argos-ht.jpg"
+    "imagem": "imagens/roadking/argos-ht.jfif"
   },
   {
     "id": 232,
@@ -2317,7 +2317,7 @@
     "indice": "120/117R",
     "preco": 797.04,
     "estoque": 114,
-    "imagem": "imagens/xbri/brutus-ta-lb.jpg"
+    "imagem": "imagens/xbri/brutus-ta-lb.webp"
   },
   {
     "id": 233,
@@ -2337,7 +2337,7 @@
     "indice": "106V",
     "preco": 744.33,
     "estoque": 180,
-    "imagem": "imagens/xbri/sportline.jpg"
+    "imagem": "imagens/xbri/sportline.webp"
   },
   {
     "id": 235,
@@ -2347,7 +2347,7 @@
     "indice": "106W",
     "preco": 677.91,
     "estoque": 47,
-    "imagem": "imagens/blackarrow/zr-p15a.jpg"
+    "imagem": "imagens/blackarrow/zr-p15a.jfif"
   },
   {
     "id": 236,
@@ -2367,7 +2367,7 @@
     "indice": "111T",
     "preco": 703.82,
     "estoque": 160,
-    "imagem": "imagens/westlake/sl399-at-lb.jpg"
+    "imagem": "imagens/westlake/sl399-at-lb.jfif"
   },
   {
     "id": 238,
@@ -2377,7 +2377,7 @@
     "indice": "111V",
     "preco": 650.54,
     "estoque": 465,
-    "imagem": "imagens/xbri/sportline-c1.jpg"
+    "imagem": "imagens/xbri/sportline-c1.png"
   },
   {
     "id": 239,
@@ -2397,7 +2397,7 @@
     "indice": "110H",
     "preco": 630.05,
     "estoque": 33,
-    "imagem": "imagens/roadking/argos-ht.jpg"
+    "imagem": "imagens/roadking/argos-ht.jfif"
   },
   {
     "id": 241,
@@ -2407,7 +2407,7 @@
     "indice": "110H",
     "preco": 683.86,
     "estoque": 340,
-    "imagem": "imagens/xbri/forza-at-c2-lb.jpg"
+    "imagem": "imagens/xbri/forza-at-c2-lb.png"
   },
   {
     "id": 242,
@@ -2417,7 +2417,7 @@
     "indice": "110H",
     "preco": 538.65,
     "estoque": 116,
-    "imagem": "imagens/bison/rp68.jpg"
+    "imagem": "imagens/bison/rp68.webp"
   },
   {
     "id": 243,
@@ -2437,7 +2437,7 @@
     "indice": "119/116Q",
     "preco": 782.25,
     "estoque": 146,
-    "imagem": "imagens/doubleking/a33-at-lb.jpg"
+    "imagem": "imagens/doubleking/a33-at-lb.webp"
   },
   {
     "id": 245,
@@ -2447,7 +2447,7 @@
     "indice": "119/116S",
     "preco": 975.56,
     "estoque": 502,
-    "imagem": "imagens/xbri/brutus-ta-lb.jpg"
+    "imagem": "imagens/xbri/brutus-ta-lb.webp"
   },
   {
     "id": 246,
@@ -2457,7 +2457,7 @@
     "indice": "121/118S",
     "preco": 1240.27,
     "estoque": 320,
-    "imagem": "imagens/xbri/brutus-ta-lb.jpg"
+    "imagem": "imagens/xbri/brutus-ta-lb.webp"
   },
   {
     "id": 247,
@@ -2487,7 +2487,7 @@
     "indice": "112T",
     "preco": 675.6,
     "estoque": 137,
-    "imagem": "imagens/xbri/forza-at-f1.jpg"
+    "imagem": "imagens/xbri/forza-at-f1.jfif"
   },
   {
     "id": 250,
@@ -2497,7 +2497,7 @@
     "indice": "112T",
     "preco": 764.57,
     "estoque": 59,
-    "imagem": "imagens/sunset/road-traction-rt-lb.jpg"
+    "imagem": "imagens/sunset/road-traction-rt-lb.png"
   },
   {
     "id": 251,
@@ -2507,7 +2507,7 @@
     "indice": "112T",
     "preco": 587.72,
     "estoque": 131,
-    "imagem": "imagens/roadwing/rw-at772-at.jpg"
+    "imagem": "imagens/roadwing/rw-at772-at.jfif"
   },
   {
     "id": 252,
@@ -2517,7 +2517,7 @@
     "indice": "120/117S",
     "preco": 956.9,
     "estoque": 953,
-    "imagem": "imagens/xbri/brutus-ta-lb.jpg"
+    "imagem": "imagens/xbri/brutus-ta-lb.webp"
   },
   {
     "id": 253,
@@ -2537,7 +2537,7 @@
     "indice": "112H",
     "preco": 659.46,
     "estoque": 584,
-    "imagem": "imagens/xbri/forza-ht-f1.jpg"
+    "imagem": "imagens/xbri/forza-ht-f1.jfif"
   },
   {
     "id": 255,
@@ -2547,7 +2547,7 @@
     "indice": "110/107Q",
     "preco": 800.31,
     "estoque": 142,
-    "imagem": "imagens/linglong/crosswind-mt.jpg"
+    "imagem": "imagens/linglong/crosswind-mt.jfif"
   },
   {
     "id": 256,
@@ -2557,7 +2557,7 @@
     "indice": "115T",
     "preco": 682.76,
     "estoque": 90,
-    "imagem": "imagens/aptany/ru025.jpg"
+    "imagem": "imagens/aptany/ru025.jfif"
   },
   {
     "id": 257,
@@ -2567,7 +2567,7 @@
     "indice": "121/118S",
     "preco": 964.22,
     "estoque": 422,
-    "imagem": "imagens/xbri/brutus-ta-lb.jpg"
+    "imagem": "imagens/xbri/brutus-ta-lb.webp"
   },
   {
     "id": 258,
@@ -2577,7 +2577,7 @@
     "indice": "124/121R",
     "preco": 1012.26,
     "estoque": 16,
-    "imagem": "imagens/xbri/brutus-ta-lb.jpg"
+    "imagem": "imagens/xbri/brutus-ta-lb.webp"
   },
   {
     "id": 259,
@@ -2597,7 +2597,7 @@
     "indice": "123/120Q",
     "preco": 919.53,
     "estoque": 21,
-    "imagem": "imagens/xbri/forza-mt-2-lb.jpg"
+    "imagem": "imagens/xbri/forza-mt-2-lb.jfif"
   },
   {
     "id": 261,
@@ -2607,7 +2607,7 @@
     "indice": "123/120R",
     "preco": 750.45,
     "estoque": 132,
-    "imagem": "imagens/xbri/forza-at-f1.jpg"
+    "imagem": "imagens/xbri/forza-at-f1.jfif"
   },
   {
     "id": 262,
@@ -2627,7 +2627,7 @@
     "indice": "123/120S",
     "preco": 896.01,
     "estoque": 86,
-    "imagem": "imagens/roadcruza/ra1100-at-lb.jpg"
+    "imagem": "imagens/roadcruza/ra1100-at-lb.webp"
   },
   {
     "id": 264,
@@ -2637,7 +2637,7 @@
     "indice": "110V",
     "preco": 697.37,
     "estoque": 102,
-    "imagem": "imagens/xbri/sportline.jpg"
+    "imagem": "imagens/xbri/sportline.webp"
   },
   {
     "id": 265,
@@ -2657,7 +2657,7 @@
     "indice": "106W",
     "preco": 659.91,
     "estoque": 34,
-    "imagem": "imagens/xbri/zr-sportline.jpg"
+    "imagem": "imagens/xbri/zr-sportline.webp"
   },
   {
     "id": 267,
@@ -2687,7 +2687,7 @@
     "indice": "125/122R",
     "preco": 1109.98,
     "estoque": 206,
-    "imagem": "imagens/xbri/brutus-ta-lb.jpg"
+    "imagem": "imagens/xbri/brutus-ta-lb.webp"
   },
   {
     "id": 270,
@@ -2697,7 +2697,7 @@
     "indice": "121/118R",
     "preco": 1054.86,
     "estoque": 430,
-    "imagem": "imagens/xbri/brutus-ta-lb.jpg"
+    "imagem": "imagens/xbri/brutus-ta-lb.webp"
   },
   {
     "id": 271,
@@ -2717,7 +2717,7 @@
     "indice": "121/118S",
     "preco": 998.78,
     "estoque": 68,
-    "imagem": "imagens/roadcruza/ra1100-at-lb.jpg"
+    "imagem": "imagens/roadcruza/ra1100-at-lb.webp"
   },
   {
     "id": 273,
@@ -2727,7 +2727,7 @@
     "indice": "121/118Q",
     "preco": 1020.82,
     "estoque": 23,
-    "imagem": "imagens/xbri/forza-mt-2-lb.jpg"
+    "imagem": "imagens/xbri/forza-mt-2-lb.jfif"
   },
   {
     "id": 274,
@@ -2737,7 +2737,7 @@
     "indice": "121/118S",
     "preco": 871.97,
     "estoque": 262,
-    "imagem": "imagens/xbri/forza-at-c1-lb.jpg"
+    "imagem": "imagens/xbri/forza-at-c1-lb.webp"
   },
   {
     "id": 275,
@@ -2747,7 +2747,7 @@
     "indice": "126/123Q",
     "preco": 988.3,
     "estoque": 122,
-    "imagem": "imagens/xbri/forza-mt-c1-lb.jpg"
+    "imagem": "imagens/xbri/forza-mt-c1-lb.jfif"
   },
   {
     "id": 276,
@@ -2767,7 +2767,7 @@
     "indice": "126/123R",
     "preco": 1118.37,
     "estoque": 315,
-    "imagem": "imagens/xbri/brutus-ta-lb.jpg"
+    "imagem": "imagens/xbri/brutus-ta-lb.webp"
   },
   {
     "id": 278,
@@ -2777,6 +2777,6 @@
     "indice": "121/118S",
     "preco": 1147.83,
     "estoque": 80,
-    "imagem": "imagens/xbri/brutus-ta-lb.jpg"
+    "imagem": "imagens/xbri/brutus-ta-lb.webp"
   }
 ]
